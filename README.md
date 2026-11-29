@@ -4,7 +4,6 @@
 
 <a href="mailto:yeocj1027@gmail.com"><img src="https://img.shields.io/badge/Gmail-yeocj1027-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/yeocheoljun"><img src="https://img.shields.io/badge/LinkedIn-yeocheoljun-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://solved.ac/profile/jun20091027"><img src="https://img.shields.io/badge/solved.ac-Diamond%20V-00C8FF?style=flat-square" /></a>
 
 </div>
 
