@@ -7,18 +7,18 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
-> AI가 짜 준 코드를 그대로 붙이는 대신, 한 줄씩 이해하며 작성해 왔습니다.<br />
-> 그 경험으로 **"왜 이 기술인가"**, **"무엇을 먼저 만들 것인가"** 를 근거로 설명하는 학생입니다.
+> AI가 짜 준 코드도 한 줄씩 이해한 다음에 씁니다.<br />
+> 그래서 왜 이 기술을 골랐는지, 무엇부터 만들었는지 근거를 대고 설명할 수 있습니다.
 
-- 🏫 부산소프트웨어마이스터고 · 교내 운영위원회 마이스터부 차장
-- 🧭 **우선순위** : 인증 → 배팅 → 정산처럼 앞 단계가 없으면 다음이 안 되는 순서로 기능을 쌓고, 배포는 일찍
-- 🤝 **조율** : 기술 선택이 갈리면 말 대신 작은 프로토타입으로 비교해 합의 (해커톤 Redis vs MySQL)
-- 📐 **명세** : API · 데이터 규격과 기술 선정 이유를 문서로 남겨 다른 사람도 재현할 수 있게
-- 📊 **데이터** : 넷플릭스 Top 10 데이터를 크롤링 · 분석한 소논문 공저
+- 부산소프트웨어마이스터고 · 교내 운영위원회 마이스터부 차장
+- 우선순위: 인증 → 배팅 → 정산처럼 앞 단계가 없으면 다음이 안 되는 순서로 기능을 쌓고, 배포는 일찍
+- 조율: 기술 선택이 갈리면 말 대신 작은 프로토타입으로 비교해 합의 (해커톤 Redis vs MySQL)
+- 명세: API · 데이터 규격과 기술 선정 이유를 문서로 남겨 다른 사람도 재현할 수 있게
+- 데이터: 넷플릭스 Top 10 데이터를 크롤링 · 분석한 소논문 공저
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | 영역 | 기술 |
 | --- | --- |
@@ -29,20 +29,20 @@
 | **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) |
 | **Language** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
-## 🚀 Projects
+## Projects
 
 | 프로젝트 | 소개 | 포인트 |
 | --- | --- | --- |
 | **[AI 리듬게임 채보 생성](https://github.com/justhumannn/rhythm_ai)**<br />개인 · 2026.06 | YouTube 링크만 넣으면 AI가 채보를 만들어 바로 플레이 | REST API 8종 명세, CRNN 모델(242개 채보 학습), Render IP 차단에 맞춰 [API](https://github.com/justhumannn/rhythm_api) · [모델 서버](https://github.com/justhumannn/rhythm_model_server) 분리 |
 | **[MATCH](https://github.com/justhumannn/MATCH-BACK)**<br />개인 · 2026.03 ~ | 체육대회 승부 예측 배팅 · 포인트 서비스 | 배팅 목록 쿼리 5회 → 1회, `@Transactional`로 잔액 정합성 확보, 스케줄러 자동 마감 · 배당 정산 ([Front](https://github.com/justhumannn/MATCH-FRONT)) |
 | **PTKOREA AI CRM 파이프라인**<br />외부 프로젝트 · 2026.07 ~ | AI가 POD · 카피 · 이미지를 N안씩 만들고 사람이 골라 CRM 시안 완성 | 6개 영역 기술 선정표, 단계 간 JSON 데이터 계약, 429 대응 재시도 · 모델 전환 |
-| **[TCM](https://github.com/justhumannn/TCM)**<br />팀 · 2026.05 · 🏆 speech상 | 카카오톡 대화에서 약속을 찾아 일정으로 저장하는 앱 | 폰(SQLite) 수집 + 로컬 LLM(gemma) 분석으로 처리 분담, 영어 발표 |
-| **너 토종 아니잖아**<br />팀 · 2025.12 · 🏆 해커톤 우수상 | AI 물고기와 대화하며 외래종을 가려내는 검문소 게임 | FastAPI 선정, DB 갈등을 시험 구현으로 조율, API · ERD 설계 |
+| **[TCM](https://github.com/justhumannn/TCM)**<br />팀 · 2026.05 · speech상 | 카카오톡 대화에서 약속을 찾아 일정으로 저장하는 앱 | 폰(SQLite) 수집 + 로컬 LLM(gemma) 분석으로 처리 분담, 영어 발표 |
+| **너 토종 아니잖아**<br />팀 · 2025.12 · 해커톤 우수상 | AI 물고기와 대화하며 외래종을 가려내는 검문소 게임 | FastAPI 선정, DB 갈등을 시험 구현으로 조율, API · ERD 설계 |
 | **[웹툰 찐팬 배지 이미지](https://github.com/justhumannn/webtoon)**<br />개인 | 네이버웹툰 배지 목록을 이미지로 저장 | Spring Boot 4 + Next.js 16, 약관 검토 문서화 |
 | **[스팀 찜 목록 카드 메이커](https://github.com/justhumannn/steam-wishlist-capture)**<br />개인 | 스팀 찜 목록을 카드 이미지로 저장 | 의존성 없는 Node.js 서버 |
 | **[Node.js 게시판](https://github.com/justhumannn/my-node-server2)**<br />개인 · 2025.06 ~ 08 | 게시판 · 투두 · 투표 웹서비스 | 첫 백엔드 프로젝트, 남긴 개선점을 MATCH에서 해결 |
 
-## 🏆 Awards & Activities
+## Awards & Activities
 
 - **2026.10** 전국 소마고 연합 해커톤 멤버 선정
 - **2026.07** PTKOREA 프로젝트 참여
